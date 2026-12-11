@@ -1,8 +1,9 @@
 ---
-title: "Resources"
-intro: "Helpful links for families navigating Montgomery County Public Schools, plus CAPA-MC organizational documents."
+title: Resources
+intro: >-
+  Helpful links for families navigating Montgomery County Public Schools, plus
+  CAPA-MC organizational documents
 ---
-
 ## Montgomery County Public Schools (MCPS)
 
 - [Parents Academy](https://www.montgomeryschoolsmd.org/departments/parentacademy/)
