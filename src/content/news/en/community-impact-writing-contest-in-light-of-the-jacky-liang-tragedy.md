@@ -2,7 +2,7 @@
 title: Community Impact Writing Contest in Light of the Jacky Liang Tragedy
 date: 2026-12-22
 excerpt: The Community Impact Writing Contest in Light of the Jacky Liang Tragedy
-image: /images/uploads/1000008200.jpg
+image: /images/uploads/1000008199.jpg
 ---
 CAPAMC, together with other CAPA organizations in the Washington, DC area, is organizing **The Community Impact Writing Contest in Light of the Jacky Liang Tragedy**.
 
@@ -28,4 +28,4 @@ We encourage students, parents, and community members to participate, share thei
 
  CAPAMC
 
-![](/images/uploads/1000008200.jpg)
+![](/images/uploads/1000008199.jpg)
